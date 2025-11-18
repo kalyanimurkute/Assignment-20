@@ -1,0 +1,64 @@
+.contact-page {
+  width: 95%;
+  margin: auto;
+  text-align: center;
+  padding: 10px 10px;
+  border-radius: 12px;
+  margin-top: 20px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+
+.contact-page .contact-head {
+  font-size: 32px;
+  font-weight: bold;
+  color: #440256;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 5%;
+}
+
+
+.contact-page p {
+  font-size: 18px;
+  color: #210022;
+  margin-top: 10px;
+}
+
+
+.contact-box {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f8b1fb;
+  border-radius: 10px;
+  width: 60%;
+  max-width: 450px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(132, 6, 138, 0.1);
+}
+
+.contact-box h4 {
+  margin-bottom: 10px;
+  color: #210022;
+}
+
+.contact-box p {
+  margin: 5px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+

@@ -1,0 +1,42 @@
+body{
+background: linear-gradient(135deg, #f5b8dd, #c09ae4);
+}
+.home-page {
+  width: 95%;
+  margin: auto;
+  text-align: center;
+  padding: 10px 10px; 
+  border-radius: 12px;
+  margin-top: 20px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+
+.home-page h5 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #d63384; 
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 5%;
+}
+
+
+.home-page p {
+  font-size: 18px;
+  color: #350232;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
